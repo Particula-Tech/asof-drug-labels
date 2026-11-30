@@ -1,0 +1,160 @@
+{
+  "dailymed_db_published": "Nov 27, 2026 09:12:55PM EST",
+  "date": "2026-11-30",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 0,
+    "batches": [],
+    "capture": {
+      "changed": [
+        "EMEA-H-C-006653"
+      ],
+      "date": "2026-11-30",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [
+        "EMEA-H-C-006653"
+      ],
+      "pi_downloaded": [
+        "EMEA-H-C-006653"
+      ],
+      "previous": "2026-11-29",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4412,
+    "decisions": [],
+    "head_after": "981b13ec25cfd0b307e37ad2b97ff58e15283a0e",
+    "head_before": "981b13ec25cfd0b307e37ad2b97ff58e15283a0e",
+    "pending": [
+      "EMEA-H-C-006653"
+    ],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-11-25",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-11-28",
+      "commits": 4412,
+      "head": "981b13ec25cfd0b307e37ad2b97ff58e15283a0e",
+      "record_to": "2026-11-25"
+    },
+    "us": {
+      "build_date": "2026-11-29",
+      "commits": 47536,
+      "head": "e619b337e9195b219b73274e2d665177b35fa30b",
+      "record_to": "2026-11-27"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2026-11-30",
+      "us": "2026-11-30"
+    },
+    "budget": 2000,
+    "date": "2026-11-30",
+    "eu_crosswalk": {},
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 3,
+      "ec.europa.eu": 206,
+      "www.ema.europa.eu": 3
+    },
+    "requests_total": 212,
+    "seconds": 123.2,
+    "started": "2026-11-30T18:07:12Z",
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2026-11-30: 0 US versions, 0 EU decisions appended; US record to 2026-11-27, EU record to 2026-11-25",
+  "sweep": false,
+  "tags": {
+    "eu": {
+      "commit": "981b13ec25cfd0b307e37ad2b97ff58e15283a0e",
+      "object": "0cae7db0c20a00c83aacbfbc3971d892d740d3e6",
+      "tag": "daily/2026-11-30"
+    },
+    "us": {
+      "commit": "e619b337e9195b219b73274e2d665177b35fa30b",
+      "object": "a2415683504a83291eca5d3aa9c92261e365fdbd",
+      "tag": "daily/2026-11-30"
+    }
+  },
+  "us": {
+    "appended": [],
+    "appended_count": 0,
+    "batches": [],
+    "candidates": [
+      {
+        "action": "pinned",
+        "inn": "linezolid",
+        "pinned_max": 25,
+        "published_date": "2026-11-27",
+        "setid": "3e5e9975-6f36-42e4-ab46-0e75dda83592",
+        "title": "ZYVOX (LINEZOLID) INJECTION, SOLUTION [PHARMACIA & UPJOHN COMPANY LLC]",
+        "version": 25
+      },
+      {
+        "action": "pinned",
+        "inn": "hydrocortisone",
+        "pinned_max": 6,
+        "published_date": "2026-11-27",
+        "setid": "40654d12-56e4-4489-be49-19c60ad918ad",
+        "title": "HYDROCORTISONE ENEMA [ANI PHARMACEUTICALS, INC.]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "nitisinone",
+        "pinned_max": 8,
+        "published_date": "2026-11-27",
+        "setid": "645c8387-30d5-4a86-a5d8-2f6b5df6d5f0",
+        "title": "NITISINONE CAPSULE [ANALOG PHARMA]",
+        "version": 8
+      },
+      {
+        "action": "pinned",
+        "inn": "atazanavir",
+        "pinned_max": 9,
+        "published_date": "2026-11-27",
+        "setid": "7fbea274-d6b5-4faa-bbf0-05fefab42114",
+        "title": "ATAZANAVIR SULFATE (ATAZANAVIR) CAPSULE [AUROBINDO PHARMA LIMITED]",
+        "version": 9
+      },
+      {
+        "action": "pinned",
+        "inn": "hydrocortisone",
+        "pinned_max": 6,
+        "published_date": "2026-11-27",
+        "setid": "a307448a-ccc4-41a8-977a-11f28f0bded9",
+        "title": "CORTENEMA (HYDROCORTISONE) ENEMA [ANI PHARMACEUTICALS, INC.]",
+        "version": 6
+      }
+    ],
+    "commits": 47536,
+    "head_after": "e619b337e9195b219b73274e2d665177b35fa30b",
+    "head_before": "e619b337e9195b219b73274e2d665177b35fa30b",
+    "listing": {
+      "db_published_date": "Nov 27, 2026 09:12:55PM EST",
+      "from": "2026-11-27",
+      "pages": 3,
+      "rows": 292,
+      "total_elements": 292
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2026-11-27",
+    "record_to_before": "2026-11-27",
+    "retired": []
+  }
+}
