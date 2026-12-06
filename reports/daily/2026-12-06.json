@@ -1,0 +1,342 @@
+{
+  "dailymed_db_published": "Dec 04, 2026 10:53:28PM EST",
+  "date": "2026-12-06",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 0,
+    "batches": [],
+    "capture": {
+      "changed": [],
+      "date": "2026-12-06",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [],
+      "pi_downloaded": [],
+      "previous": "2026-12-05",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4415,
+    "decisions": [],
+    "head_after": "966f928f9eb76d88f38fffbb197998235dbbd10c",
+    "head_before": "966f928f9eb76d88f38fffbb197998235dbbd10c",
+    "pending": [],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-11-27",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-12-03",
+      "commits": 4415,
+      "head": "966f928f9eb76d88f38fffbb197998235dbbd10c",
+      "record_to": "2026-11-27"
+    },
+    "us": {
+      "build_date": "2026-12-06",
+      "commits": 47612,
+      "head": "67932f3422013b860f393489ff5e040ce0dfd477",
+      "record_to": "2026-12-04"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2026-12-06",
+      "us": "2026-12-06"
+    },
+    "budget": 5973,
+    "date": "2026-12-06",
+    "eu_crosswalk": {},
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 3993,
+      "ec.europa.eu": 206,
+      "www.ema.europa.eu": 2
+    },
+    "requests_total": 4201,
+    "seconds": 2124.0,
+    "started": "2026-12-06T15:05:21Z",
+    "sweep_retries": {
+      "from": "2026-11-06",
+      "resolved": [],
+      "retried": []
+    },
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2026-12-06: 3 US versions, 0 EU decisions appended; US record to 2026-12-04, EU record to 2026-11-27",
+  "sweep": true,
+  "tags": {
+    "eu": {
+      "commit": "966f928f9eb76d88f38fffbb197998235dbbd10c",
+      "object": "3a2f623d293ca0a7473642de96f656fe4b71284a",
+      "tag": "daily/2026-12-06"
+    },
+    "us": {
+      "commit": "67932f3422013b860f393489ff5e040ce0dfd477",
+      "object": "bbc2503eaefbebed49e06d007bd41e2be3b6aef3",
+      "tag": "daily/2026-12-06"
+    }
+  },
+  "us": {
+    "appended": [
+      {
+        "added": "2026-12-06",
+        "commit": "48ffa8f2bc44c4bf0187cdd1694fc6bb2c30a595",
+        "inn": "clindamycin",
+        "published_date": "2026-12-02",
+        "setid": "f7b4e985-719a-4547-b624-94612d520991",
+        "title": null,
+        "version": 11
+      },
+      {
+        "added": "2026-12-06",
+        "commit": "facfca8e9be68ed30aedb721a66e084238a961b8",
+        "inn": "metoprolol",
+        "published_date": "2026-12-03",
+        "setid": "90aa06a3-100f-4466-b950-506303707b01",
+        "title": null,
+        "version": 10
+      },
+      {
+        "added": "2026-12-06",
+        "commit": "67932f3422013b860f393489ff5e040ce0dfd477",
+        "inn": "ranolazine",
+        "published_date": "2026-12-03",
+        "setid": "dd9f81e4-50da-4551-aed5-559d304df42e",
+        "title": null,
+        "version": 4
+      }
+    ],
+    "appended_count": 3,
+    "batches": [
+      "2026-12-06"
+    ],
+    "candidates": [
+      {
+        "action": "pinned",
+        "inn": "emtricitabine",
+        "pinned_max": 14,
+        "published_date": "2026-12-04",
+        "setid": "06f66e98-e6ee-4538-9506-6c1282cc14c1",
+        "title": "DESCOVY (EMTRICITABINE AND TENOFOVIR ALAFENAMIDE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 14
+      },
+      {
+        "action": "pinned",
+        "inn": "buprenorphine",
+        "pinned_max": 33,
+        "published_date": "2026-12-04",
+        "setid": "1bf8b35a-b769-465c-a2f8-099868dfcd2f",
+        "title": "BUPRENORPHINE TABLET [HIKMA PHARMACEUTICALS USA INC.]",
+        "version": 33
+      },
+      {
+        "action": "pinned",
+        "inn": "benzoyl-peroxide",
+        "pinned_max": 9,
+        "published_date": "2026-12-04",
+        "setid": "1c7040f2-e503-408a-b07e-72c7972ce78d",
+        "title": "CLINDAMYCIN PHOSPHATE AND BENZOYL PEROXIDE (CLINDAMYCIN, BENZOYL PEROXIDE) GEL [PADAGIS ISRAEL PHARMACEUTICALS LTD]",
+        "version": 9
+      },
+      {
+        "action": "pinned",
+        "inn": "quetiapine",
+        "pinned_max": 18,
+        "published_date": "2026-12-04",
+        "setid": "2d77412a-e084-4406-ac33-d882aece9354",
+        "title": "QUETIAPINE TABLET, FILM COATED [ACCORD HEALTHCARE INC.]",
+        "version": 18
+      },
+      {
+        "action": "pinned",
+        "inn": "valganciclovir",
+        "pinned_max": 25,
+        "published_date": "2026-12-04",
+        "setid": "4c517a39-2ded-4c5a-8d56-276853414b31",
+        "title": "VALCYTE (VALGANCICLOVIR) TABLET, FILM COATED VALCYTE (VALGANCICLOVIR HYDROCHLORIDE) POWDER, FOR SOLUTION [H2-PHARMA, LLC]",
+        "version": 25
+      },
+      {
+        "action": "pinned",
+        "inn": "tocilizumab",
+        "pinned_max": 10,
+        "published_date": "2026-12-04",
+        "setid": "581c288f-8015-40ef-a4c3-683c96db193d",
+        "title": "AVTOZMA (TOCILIZUMAB) INJECTION, SOLUTION [CELLTRION USA, INC.]",
+        "version": 10
+      },
+      {
+        "action": "pinned",
+        "inn": "clavulanic-acid",
+        "pinned_max": 15,
+        "published_date": "2026-12-04",
+        "setid": "6339bcdb-060f-4558-9f42-6bf7f935e138",
+        "title": "AMOXICILLIN AND CLAVULANATE POTASSIUM SUSPENSION [HIKMA PHARMACEUTICALS USA INC.]",
+        "version": 15
+      },
+      {
+        "action": "pinned",
+        "inn": "bictegravir",
+        "pinned_max": 27,
+        "published_date": "2026-12-04",
+        "setid": "664cb8f0-1f65-441b-b0d9-ba3d798be309",
+        "title": "BIKTARVY (BICTEGRAVIR SODIUM, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE FUMARATE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 27
+      },
+      {
+        "action": "pinned",
+        "inn": "tofacitinib",
+        "pinned_max": 20,
+        "published_date": "2026-12-04",
+        "setid": "68e3d6b2-7838-4d2d-a417-09d919b43e13",
+        "title": "XELJANZ (TOFACITINIB) TABLET, FILM COATED XELJANZ XR (TOFACITINIB) TABLET, EXTENDED RELEASE XELJANZ (TOFACITINIB) SOLUTION [U.S. PHARMACEUTICALS]",
+        "version": 20
+      },
+      {
+        "action": "pinned",
+        "inn": "mesalamine",
+        "pinned_max": 37,
+        "published_date": "2026-12-04",
+        "setid": "7951139c-b271-45a4-b523-34b23800917b",
+        "title": "APRISO (MESALAMINE) CAPSULE, EXTENDED RELEASE [SALIX PHARMACEUTICALS, INC.]",
+        "version": 37
+      },
+      {
+        "action": "pinned",
+        "inn": "omalizumab",
+        "pinned_max": 33,
+        "published_date": "2026-12-04",
+        "setid": "7f6a2191-adfb-48b9-9bfa-0d9920479f0d",
+        "title": "XOLAIR (OMALIZUMAB) INJECTION, SOLUTION XOLAIR PFS (OMALIZUMAB) INJECTION, SOLUTION XOLAIR (OMALIZUMAB) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 33
+      },
+      {
+        "action": "pinned",
+        "inn": "dapagliflozin",
+        "pinned_max": 3,
+        "published_date": "2026-12-04",
+        "setid": "8296f538-4c23-4d6c-be53-8005b83c24b7",
+        "title": "DAPAGLIFLOZIN TABLET, FILM COATED [SANDOZ INC]",
+        "version": 3
+      },
+      {
+        "action": "pinned",
+        "inn": "dexmedetomidine",
+        "pinned_max": 8,
+        "published_date": "2026-12-04",
+        "setid": "99476e8c-2527-4cb0-9d67-9f9cd91343c6",
+        "title": "IGALMI (DEXMEDETOMIDINE) FILM [BIOXCEL THERAPEUTICS, INC.]",
+        "version": 8
+      },
+      {
+        "action": "pinned",
+        "inn": "epinephrine",
+        "pinned_max": 8,
+        "published_date": "2026-12-04",
+        "setid": "a1758142-a905-401d-8961-05829f51023a",
+        "title": "NEFFY (EPINEPHRINE) SPRAY [ARS PHARMACEUTICALS OPERATIONS, INC.]",
+        "version": 8
+      },
+      {
+        "action": "pinned",
+        "inn": "alogliptin",
+        "pinned_max": 23,
+        "published_date": "2026-12-04",
+        "setid": "a3768c7e-aa4c-44d3-bc53-43bb7346c0b0",
+        "title": "NESINA (ALOGLIPTIN) TABLET, FILM COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 23
+      },
+      {
+        "action": "pinned",
+        "inn": "aprepitant",
+        "pinned_max": 11,
+        "published_date": "2026-12-04",
+        "setid": "af9b6086-4bf2-472c-8740-4134eaaebace",
+        "title": "APREPITANT CAPSULE APREPITANT (APREPITANT) KIT [TORRENT PHARMACEUTICALS LIMITED]",
+        "version": 11
+      },
+      {
+        "action": "pinned",
+        "inn": "oxybutynin",
+        "pinned_max": 16,
+        "published_date": "2026-12-04",
+        "setid": "cb7aba8d-6913-4f57-8eb4-c6d6ff0b2a29",
+        "title": "OXYBUTYNIN CHLORIDE TABLET [TEVA PHARMACEUTICALS USA, INC.]",
+        "version": 16
+      },
+      {
+        "action": "pinned",
+        "inn": "voriconazole",
+        "pinned_max": 59,
+        "published_date": "2026-12-04",
+        "setid": "ce3ef5cf-3087-4d92-9d94-9eb8287228db",
+        "title": "VFEND (VORICONAZOLE) TABLET, FILM COATED VFEND (VORICONAZOLE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION VFEND (VORICONAZOLE) POWDER, FOR SUSPENSION [ROERIG]",
+        "version": 59
+      },
+      {
+        "action": "pinned",
+        "inn": "clonazepam",
+        "pinned_max": 7,
+        "published_date": "2026-12-04",
+        "setid": "cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+        "title": "KLONOPIN (CLONAZEPAM) TABLET [H2-PHARMA, LLC]",
+        "version": 7
+      },
+      {
+        "action": "pinned",
+        "inn": "bumetanide",
+        "pinned_max": 5,
+        "published_date": "2026-12-04",
+        "setid": "d6f752c5-d2bd-4f77-9611-ca2110066d1f",
+        "title": "ENBUMYST (BUMETANIDE) SPRAY [CORSTASIS USA LLC]",
+        "version": 5
+      },
+      {
+        "action": "pinned",
+        "inn": "capecitabine",
+        "pinned_max": 33,
+        "published_date": "2026-12-04",
+        "setid": "e702d84d-7162-4751-bf37-d724cc7e45a5",
+        "title": "XELODA (CAPECITABINE) TABLET, FILM COATED [H2-PHARMA, LLC]",
+        "version": 33
+      }
+    ],
+    "commits": 47612,
+    "head_after": "67932f3422013b860f393489ff5e040ce0dfd477",
+    "head_before": "e2db90c159ab5e445b1f7e2594d3b6e852b370f8",
+    "listing": {
+      "db_published_date": "Dec 04, 2026 10:53:28PM EST",
+      "from": "2026-12-04",
+      "pages": 4,
+      "rows": 307,
+      "total_elements": 307
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2026-12-04",
+    "record_to_before": "2026-12-04",
+    "retired": [
+      "01b44f91-9b68-464a-9693-b5d3e793bf3c",
+      "0837aabc-e796-0e07-8958-71f1ff6e89bf",
+      "09e383a8-e912-4cf7-8fb3-05545af80dd0",
+      "90aa06a3-100f-4466-b950-506303707b01",
+      "a4d555fa-787c-40fb-bb7d-b0d4f7318fd0",
+      "c342beac-547b-4b0b-a39c-44a0961f924b",
+      "dd0ee2bf-f658-42dc-976d-49af0b1f32b5",
+      "dd9f81e4-50da-4551-aed5-559d304df42e",
+      "e94895d9-f040-4a75-9f04-9814238b8f3c",
+      "f7b4e985-719a-4547-b624-94612d520991"
+    ]
+  }
+}
