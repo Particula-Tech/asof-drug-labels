@@ -1784,9 +1784,9 @@
   "ema_product_number": "EMEA/H/C/001110",
   "eu_number": "EU/1/10/612",
   "h_page": {
-    "fetched": "2026-11-01T12:43:09Z",
-    "sha256": "1f0674a0377321f30de36977c882a2e73aecf40dfa6d29c962f06d89fe53cea2",
-    "size": 66232,
+    "fetched": "2026-12-07T18:15:23Z",
+    "sha256": "91cf8278788820259ebc5581d9960d226467356025cc1ed877572b6226ceec79",
+    "size": 66524,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h612.htm"
   },
   "inn": "eltrombopag",
@@ -1795,7 +1795,7 @@
   "procedure_counts": {
     "carried_by_later_decision": 25,
     "decisions_without_annex_files": 1,
-    "procedures": 60,
+    "procedures": 61,
     "with_annex_files": 25,
     "with_decision": 26
   },
@@ -7600,6 +7600,29 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-03",
+      "decision": {
+        "date": null,
+        "number": null
+      },
+      "ema_number": "EMA/VR/0000391624",
+      "files_anx": null,
+      "files_dec": null,
+      "id": "171853",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Variation",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -7712,7 +7735,7 @@
     "inn": "Eltrombopag",
     "mah": "Novartis Europharm Limited",
     "name": "Revolade",
-    "regenerated": "2026/05/28 11:40:20",
+    "regenerated": "2026/12/07 14:23:14",
     "status": "ACTIVE"
   }
 }
