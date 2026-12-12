@@ -316,9 +316,9 @@
   "ema_product_number": "EMEA/H/C/004975",
   "eu_number": "EU/1/21/1623",
   "h_page": {
-    "fetched": "2026-11-01T12:53:17Z",
-    "sha256": "4f1eb1c83d8cc8dd1230d7f6f57554ad0a1f2aac4ad04f5a8814e75ab241340f",
-    "size": 23769,
+    "fetched": "2026-12-12T21:31:38Z",
+    "sha256": "bd807090e5619f9434dd476b23a4c743be1eb6c9d84f23c3858bf4336f8955c2",
+    "size": 24061,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h1623.htm"
   },
   "inn": "anifrolumab",
@@ -327,7 +327,7 @@
   "procedure_counts": {
     "carried_by_later_decision": 6,
     "decisions_without_annex_files": 0,
-    "procedures": 13,
+    "procedures": 14,
     "with_annex_files": 5,
     "with_decision": 5
   },
@@ -1379,6 +1379,29 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-01",
+      "decision": {
+        "date": null,
+        "number": null
+      },
+      "ema_number": "EMA/VR/0000386206",
+      "files_anx": null,
+      "files_dec": null,
+      "id": "171876",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Variation",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -1472,7 +1495,7 @@
     "inn": "anifrolumab",
     "mah": "AstraZeneca AB",
     "name": "Saphnelo",
-    "regenerated": "2026/10/22 13:15:07",
+    "regenerated": "2026/12/09 09:15:12",
     "status": "ACTIVE"
   }
 }
