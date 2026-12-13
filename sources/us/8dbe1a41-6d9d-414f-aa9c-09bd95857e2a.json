@@ -1,5 +1,5 @@
 {
-  "history_title": "DAPSONE GEL [PACIFIC PHARMA, INC.]",
+  "history_title": null,
   "inn": "dapsone",
   "listed_versions": [
     {
@@ -25,12 +25,17 @@
     {
       "published_date": "2025-12-12",
       "version": 6
+    },
+    {
+      "published_date": "2026-12-07",
+      "version": 7
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-13",
   "setid": "8dbe1a41-6d9d-414f-aa9c-09bd95857e2a",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2017-10-23",
@@ -67,6 +72,13 @@
       "sha256": "949d9c89b50deb0091457485ea248106b6422bdd8d255b83961e86a4db6782c6",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=8dbe1a41-6d9d-414f-aa9c-09bd95857e2a&version=6",
       "version": 6
+    },
+    {
+      "added": "2026-12-13",
+      "published_date": "2026-12-07",
+      "sha256": "feb311b09c66a6f9f503f57e85b3ffaa9a1aa54e8a57b860d08847e4c337bd87",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1001417",
+      "version": 7
     }
   ]
 }
