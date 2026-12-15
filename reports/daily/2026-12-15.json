@@ -1,0 +1,281 @@
+{
+  "dailymed_db_published": "Dec 11, 2026 10:46:41PM EST",
+  "date": "2026-12-15",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 2,
+    "batches": [
+      "2026-12-15"
+    ],
+    "capture": {
+      "changed": [
+        "EMEA-H-C-004169",
+        "EMEA-H-C-004759"
+      ],
+      "date": "2026-12-15",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [
+        "EMEA-H-C-004759"
+      ],
+      "pi_downloaded": [
+        "EMEA-H-C-004759"
+      ],
+      "previous": "2026-12-13",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4422,
+    "decisions": [
+      {
+        "added": "2026-12-15",
+        "commit": "20a44815359a718e08eb1c4ae13a1977bb7da966",
+        "decision_date": "2026-12-04",
+        "decision_number": "(2026) 9139",
+        "dir": "EMEA-H-C-000278",
+        "inn": "trastuzumab",
+        "name": "Herceptin",
+        "procedure_id": "171504",
+        "skipped": null,
+        "type": "Centralised - Yearly update"
+      },
+      {
+        "added": "2026-12-15",
+        "commit": "82dce6c24c14bb69ecce8a49f32c22da4970392f",
+        "decision_date": "2026-12-09",
+        "decision_number": "(2026) 9331",
+        "dir": "EMEA-H-C-002753",
+        "inn": "dolutegravir",
+        "name": "Tivicay",
+        "procedure_id": "171703",
+        "skipped": null,
+        "type": "Centralised - 2-Monthly update"
+      }
+    ],
+    "head_after": "82dce6c24c14bb69ecce8a49f32c22da4970392f",
+    "head_before": "5190c376ebbd3735c0c735842ed4c1c19e9b480a",
+    "pending": [
+      "EMEA-H-C-004759"
+    ],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-12-09",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-12-15",
+      "commits": 4422,
+      "head": "82dce6c24c14bb69ecce8a49f32c22da4970392f",
+      "record_to": "2026-12-09"
+    },
+    "us": {
+      "build_date": "2026-12-13",
+      "commits": 47718,
+      "head": "3938d8e5a89bf6122144d98ece1e0574910e4b48",
+      "record_to": "2026-12-11"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2026-12-15",
+      "us": "2026-12-15"
+    },
+    "budget": 2000,
+    "date": "2026-12-15",
+    "eu_crosswalk": {
+      "crosswalk": {
+        "changed": [
+          "dolutegravir.json",
+          "trastuzumab.json"
+        ],
+        "problems": []
+      },
+      "products_synced": [
+        "EMEA-H-C-000278",
+        "EMEA-H-C-002753"
+      ]
+    },
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 4,
+      "ec.europa.eu": 208,
+      "www.ema.europa.eu": 3
+    },
+    "requests_total": 215,
+    "seconds": 139.0,
+    "started": "2026-12-15T00:20:29Z",
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2026-12-15: 0 US versions, 2 EU decisions appended; US record to 2026-12-11, EU record to 2026-12-09",
+  "sweep": false,
+  "tags": {
+    "eu": {
+      "commit": "82dce6c24c14bb69ecce8a49f32c22da4970392f",
+      "object": "0209a52110e092b7eb8b68e18c22ebada57ccbe1",
+      "tag": "daily/2026-12-15"
+    },
+    "us": {
+      "commit": "3938d8e5a89bf6122144d98ece1e0574910e4b48",
+      "object": "0038e69a4c94e542d48bebcdab5e9deed08f40a2",
+      "tag": "daily/2026-12-15"
+    }
+  },
+  "us": {
+    "appended": [],
+    "appended_count": 0,
+    "batches": [],
+    "candidates": [
+      {
+        "action": "pinned",
+        "inn": "cobicistat",
+        "pinned_max": 23,
+        "published_date": "2026-12-11",
+        "setid": "34784acf-15ed-4715-b504-eb30430518e9",
+        "title": "GENVOYA (ELVITEGRAVIR, COBICISTAT, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 23
+      },
+      {
+        "action": "pinned",
+        "inn": "lurasidone",
+        "pinned_max": 10,
+        "published_date": "2026-12-11",
+        "setid": "36b6bacd-ac11-493b-a8a4-8dad448ed9d5",
+        "title": "LURASIDONE HYDROCHLORIDE TABLET, FILM COATED [ASCEND LABORATORIES, LLC]",
+        "version": 10
+      },
+      {
+        "action": "pinned",
+        "inn": "sildenafil",
+        "pinned_max": 6,
+        "published_date": "2026-12-11",
+        "setid": "3bb9363e-b28d-4019-8aae-539233dca214",
+        "title": "REVATIO (SILDENAFIL CITRATE) TABLET, FILM COATED REVATIO (SILDENAFIL CITRATE) INJECTION, SOLUTION [VIATRIS SPECIALTY LLC]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "methenamine",
+        "pinned_max": 9,
+        "published_date": "2026-12-11",
+        "setid": "4412d667-63f6-427e-a5c6-376a0e1e172d",
+        "title": "METHENAMINE HIPPURATE TABLET [INGENUS PHARMACEUTICALS, LLC]",
+        "version": 9
+      },
+      {
+        "action": "pinned",
+        "inn": "cyproheptadine",
+        "pinned_max": 7,
+        "published_date": "2026-12-11",
+        "setid": "56f428c9-8d33-4c91-91d8-1fe194335066",
+        "title": "CYPROHEPTADINE HYDROCHLORIDE TABLET [INGENUS PHARMACEUTICALS LLC]",
+        "version": 7
+      },
+      {
+        "action": "pinned",
+        "inn": "risankizumab",
+        "pinned_max": 182,
+        "published_date": "2026-12-11",
+        "setid": "7148c8eb-b39e-e20a-6494-a6df82392858",
+        "title": "SKYRIZI (RISANKIZUMAB-RZAA) INJECTION SKYRIZI (RISANKIZUMAB-RZAA) KIT SKYRIZI (RISANKIZUMAB-RZAA) INJECTION, SOLUTION [ABBVIE INC.]",
+        "version": 182
+      },
+      {
+        "action": "pinned",
+        "inn": "trospium",
+        "pinned_max": 7,
+        "published_date": "2026-12-11",
+        "setid": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+        "title": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+        "version": 7
+      },
+      {
+        "action": "pinned",
+        "inn": "valganciclovir",
+        "pinned_max": 27,
+        "published_date": "2026-12-11",
+        "setid": "92281301-5fb5-4eea-8766-4863e241c234",
+        "title": "VALGANCICLOVIR HYDROCHLORIDE FOR ORAL (VALGANCICLOVIR HYDROCHLORIDE) POWDER, FOR SOLUTION [ACTAVIS PHARMA, INC.]",
+        "version": 27
+      },
+      {
+        "action": "pinned",
+        "inn": "trastuzumab",
+        "pinned_max": 15,
+        "published_date": "2026-12-11",
+        "setid": "ae71c003-883a-4cd8-ad50-e8cc9a54e971",
+        "title": "HERZUMA (TRASTUZUMAB) KIT HERZUMA (TRASTUZUMAB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [CEPHALON, INC.]",
+        "version": 15
+      },
+      {
+        "action": "pinned",
+        "inn": "filgrastim",
+        "pinned_max": 15,
+        "published_date": "2026-12-11",
+        "setid": "c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+        "title": "ZARXIO (FILGRASTIM-SNDZ) INJECTION, SOLUTION [SANDOZ INC.]",
+        "version": 15
+      },
+      {
+        "action": "pinned",
+        "inn": "doxorubicin",
+        "pinned_max": 11,
+        "published_date": "2026-12-11",
+        "setid": "cf25a018-e795-49e4-8533-a581f8366dd9",
+        "title": "DOXORUBICIN HYDROCHLORIDE LIPOSOME INJECTION, SUSPENSION, LIPOSOMAL [BAXTER HEALTHCARE COMPANY]",
+        "version": 11
+      },
+      {
+        "action": "pinned",
+        "inn": "leucovorin",
+        "pinned_max": 8,
+        "published_date": "2026-12-11",
+        "setid": "d122b875-435e-4e00-b945-7a0546df95c2",
+        "title": "VYKOURA (LEUCOVORIN CALCIUM) INJECTION [AVYXA PHARMA, LLC]",
+        "version": 8
+      },
+      {
+        "action": "pinned",
+        "inn": "gemcitabine",
+        "pinned_max": 12,
+        "published_date": "2026-12-11",
+        "setid": "e18ed1cb-7dd0-4001-bfda-17d1f4587fb8",
+        "title": "GEMCITABINE INJECTION, SOLUTION [HOSPIRA, INC.]",
+        "version": 12
+      },
+      {
+        "action": "pinned",
+        "inn": "dexmedetomidine",
+        "pinned_max": 22,
+        "published_date": "2026-12-11",
+        "setid": "ebdfe2e8-30ca-4f18-935a-41bcbbce4937",
+        "title": "DEXMEDETOMIDINE INJECTION, SOLUTION, CONCENTRATE [MYLAN INSTITUTIONAL LLC]",
+        "version": 22
+      }
+    ],
+    "commits": 47718,
+    "head_after": "3938d8e5a89bf6122144d98ece1e0574910e4b48",
+    "head_before": "3938d8e5a89bf6122144d98ece1e0574910e4b48",
+    "listing": {
+      "db_published_date": "Dec 11, 2026 10:46:41PM EST",
+      "from": "2026-12-11",
+      "pages": 4,
+      "rows": 350,
+      "total_elements": 350
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2026-12-11",
+    "record_to_before": "2026-12-11",
+    "retired": []
+  }
+}

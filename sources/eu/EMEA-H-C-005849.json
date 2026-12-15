@@ -531,9 +531,9 @@
   "ema_product_number": "EMEA/H/C/005849",
   "eu_number": "EU/1/22/1674",
   "h_page": {
-    "fetched": "2026-12-12T21:31:44Z",
-    "sha256": "eccb07c9ddfccd2299e6c9f67c54fec0aa7833ea0d2aa41e146587ce7f37b12f",
-    "size": 29633,
+    "fetched": "2026-12-15T00:22:26Z",
+    "sha256": "3e579526e55b440392f91549a4a2b80dd0eda9f48a707441cb56fdbdd0838832",
+    "size": 29925,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h1674.htm"
   },
   "inn": "efgartigimod-alfa",
@@ -542,7 +542,7 @@
   "procedure_counts": {
     "carried_by_later_decision": 8,
     "decisions_without_annex_files": 0,
-    "procedures": 16,
+    "procedures": 17,
     "with_annex_files": 8,
     "with_decision": 8
   },
@@ -2221,6 +2221,29 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-10",
+      "decision": {
+        "date": null,
+        "number": null
+      },
+      "ema_number": "EMA/VR/0000357676",
+      "files_anx": null,
+      "files_dec": null,
+      "id": "171917",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Variation",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -2343,7 +2366,7 @@
     "inn": "efgartigimod alfa",
     "mah": "argenx BV",
     "name": "Vyvgart",
-    "regenerated": "2026/12/09 09:15:16",
+    "regenerated": "2026/12/14 08:49:01",
     "status": "ACTIVE"
   }
 }
