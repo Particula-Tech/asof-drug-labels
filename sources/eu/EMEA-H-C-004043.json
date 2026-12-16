@@ -985,15 +985,30 @@
       "status": "fetched",
       "type": "Centralised - Variation",
       "url": "https://ec.europa.eu/health/documents/community-register/2026/20261125171348/anx_171348_en.pdf"
+    },
+    {
+      "annex_languages": [
+        "cs"
+      ],
+      "closed": "2026-12-15",
+      "decision_date": "2026-11-25",
+      "decision_languages": [],
+      "decision_number": "(2026) 8749",
+      "ema_number": null,
+      "procedure_id": "171993",
+      "reason": "corrigendum without an English annex file (annex languages: cs)",
+      "remark": null,
+      "status": "logged",
+      "type": "Corrigendum"
     }
   ],
   "dir": "EMEA-H-C-004043",
   "ema_product_number": "EMEA/H/C/004043",
   "eu_number": "EU/1/17/1231",
   "h_page": {
-    "fetched": "2026-12-03T06:07:25Z",
-    "sha256": "fb617bef80527608df4181d1a3882e71b1d5054178784e01c39cd8102b0bb175",
-    "size": 41780,
+    "fetched": "2026-12-16T01:53:16Z",
+    "sha256": "88f0bb192bb4a75f22b0b6faba8153a7dcc74684d9598b8997ff80c0c814c7f2",
+    "size": 42088,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h1231.htm"
   },
   "inn": "ocrelizumab",
@@ -1002,9 +1017,9 @@
   "procedure_counts": {
     "carried_by_later_decision": 16,
     "decisions_without_annex_files": 0,
-    "procedures": 31,
-    "with_annex_files": 15,
-    "with_decision": 15
+    "procedures": 32,
+    "with_annex_files": 16,
+    "with_decision": 16
   },
   "procedures": [
     {
@@ -4151,6 +4166,34 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-15",
+      "decision": {
+        "date": "2026-11-25",
+        "number": "(2026) 8749"
+      },
+      "ema_number": null,
+      "files_anx": [
+        {
+          "code": "cs",
+          "code_oj": null
+        }
+      ],
+      "files_dec": null,
+      "id": "171993",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Corrigendum",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -4244,7 +4287,7 @@
     "inn": "ocrelizumab",
     "mah": "Roche Registration GmbH",
     "name": "Ocrevus",
-    "regenerated": "2026/12/02 09:27:30",
+    "regenerated": "2026/12/15 18:11:51",
     "status": "ACTIVE"
   }
 }
